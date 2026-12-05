@@ -1,0 +1,1 @@
+# mc-setup.sh
