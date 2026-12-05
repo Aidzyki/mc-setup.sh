@@ -35,7 +35,7 @@ ufw --force enable
 echo "📦 [4/7] Скачиваем ядро Fabric ${MC_VERSION}..."
 mkdir -p "$MC_DIR/mods"
 cd "$MC_DIR"
-curl -fsSL "https://meta.fabricmc.net/v2/versions/loader/${MC_VERSION}/0.16.9/1.0.1/server/jar" -o server.jar
+curl -fsSL "https://meta.fabricmc.net/v2/versions/loader/${MC_VERSION}/0.16.10/1.0.1/server/jar" -o server.jar
 
 echo "⚡ [5/7] Автоматически качаем моды на оптимизацию ОЗУ (FerriteCore, Lithium, ModernFix, Fabric-API)..."
 for MOD in "ferrite-core" "lithium" "fabric-api" "modernfix"; do
